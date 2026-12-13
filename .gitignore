@@ -1,0 +1,64 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+*.iml
+
+# Android / Gradle (Planned Android App)
+.gradle/
+build/
+app/build/
+*/build/
+local.properties
+*.apk
+*.aab
+*.ap_
+*.dex
+captures/
+.externalNativeBuild/
+.cxx/
+*.jks
+*.keystore
+
+# Python / ML Training & Evaluation (Planned)
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.ipynb_checkpoints/
+wandb/
+runs/
+mlruns/
+
+# Datasets, Raw Captures & Model Artifacts (Keep large/private media out of Git)
+data/raw/
+data/processed/
+data/videos/
+datasets/
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.zip
+*.tar
+*.tar.gz
+*.pt
+*.pth
+*.onnx
+*.tflite
+*.pb
+*.bin
+*.safetensors
+
+# Secrets & Environment
+.env
+.env.*
+*.secret

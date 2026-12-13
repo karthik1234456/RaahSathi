@@ -1,0 +1,30 @@
+{
+  "name": "raahsathi-concept-video",
+  "version": "0.1.0",
+  "private": true,
+  "description": "18-second Remotion concept animation for RaahSathi hackathon idea submission",
+  "scripts": {
+    "studio": "remotion studio",
+    "voiceover": "node scripts/generate-voiceover.mjs",
+    "mix-audio": "node scripts/build-timeline-and-audio.mjs",
+    "transcribe": "node scripts/transcribe-whisper.mjs",
+    "prepare-assets": "npm run voiceover && npm run mix-audio && npm run transcribe",
+    "build": "remotion render src/index.ts RaahSathiLandscape out/raahsathi.mp4 --codec=h264",
+    "build:vertical": "remotion render src/index.ts RaahSathiVertical out/raahsathi-vertical.mp4 --codec=h264"
+  },
+  "dependencies": {
+    "@fontsource/inter": "^5.1.1",
+    "@remotion/captions": "4.0.549",
+    "@remotion/cli": "4.0.549",
+    "@remotion/install-whisper-cpp": "^4.0.549",
+    "dotenv": "^16.4.7",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "4.0.549"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.7.3"
+  }
+}

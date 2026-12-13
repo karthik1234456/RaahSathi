@@ -1,0 +1,16 @@
+{
+  "engine": "whisper.cpp-1.5.5:base.en",
+  "expectedScript": "Blind people walk the same streets every day. Then, overnight, a pit appears. RaahSathi learns your route, stays silent about what you know, and warns only about what changed. New object ahead, left, three steps. Offline, on your phone. RaahSathi.",
+  "whisperRawText": "Blind people walk the same streets every day. Then, overnight, a pit appears. Rasaati learns your route, stays silent about what you know and warns only about what changed. New object ahead, left three steps. Offline on your phone, Rasaati.",
+  "wordCountExpected": 40,
+  "wordCountRecognized": 40,
+  "mergedCaptionTokens": 40,
+  "expectedMissingInWhisper": [
+    "raahsathi",
+    "raahsathi"
+  ],
+  "extraInWhisper": [
+    "rasaati",
+    "rasaati"
+  ]
+}

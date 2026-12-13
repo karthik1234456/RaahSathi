@@ -1,0 +1,282 @@
+[
+  {
+    "text": "Blind",
+    "startMs": 120,
+    "endMs": 370,
+    "timestampMs": 340,
+    "confidence": 0.955061
+  },
+  {
+    "text": " people",
+    "startMs": 370,
+    "endMs": 810,
+    "timestampMs": 800,
+    "confidence": 0.990008
+  },
+  {
+    "text": " walk",
+    "startMs": 810,
+    "endMs": 1100,
+    "timestampMs": 1080,
+    "confidence": 0.713635
+  },
+  {
+    "text": " the",
+    "startMs": 1100,
+    "endMs": 1320,
+    "timestampMs": 1260,
+    "confidence": 0.991522
+  },
+  {
+    "text": " same",
+    "startMs": 1320,
+    "endMs": 1610,
+    "timestampMs": 1500,
+    "confidence": 0.998586
+  },
+  {
+    "text": " streets",
+    "startMs": 1610,
+    "endMs": 2130,
+    "timestampMs": 1920,
+    "confidence": 0.975558
+  },
+  {
+    "text": " every",
+    "startMs": 2130,
+    "endMs": 2500,
+    "timestampMs": 2320,
+    "confidence": 0.810634
+  },
+  {
+    "text": " day.",
+    "startMs": 2500,
+    "endMs": 2945,
+    "timestampMs": 2720,
+    "confidence": 0.997096
+  },
+  {
+    "text": " Then,",
+    "startMs": 2998,
+    "endMs": 3520,
+    "timestampMs": 3320,
+    "confidence": 0.994052
+  },
+  {
+    "text": " overnight,",
+    "startMs": 3520,
+    "endMs": 4310,
+    "timestampMs": 3780,
+    "confidence": 0.951101
+  },
+  {
+    "text": " a",
+    "startMs": 4310,
+    "endMs": 4420,
+    "timestampMs": 4300,
+    "confidence": 0.979332
+  },
+  {
+    "text": " pit",
+    "startMs": 4420,
+    "endMs": 4630,
+    "timestampMs": 4460,
+    "confidence": 0.91966
+  },
+  {
+    "text": " appears.",
+    "startMs": 4630,
+    "endMs": 5249,
+    "timestampMs": 4800,
+    "confidence": 0.987756
+  },
+  {
+    "text": " RaahSathi",
+    "startMs": 5300,
+    "endMs": 5760,
+    "timestampMs": 5420,
+    "confidence": 0.310683
+  },
+  {
+    "text": " learns",
+    "startMs": 5760,
+    "endMs": 6160,
+    "timestampMs": 6160,
+    "confidence": 0.991991
+  },
+  {
+    "text": " your",
+    "startMs": 6160,
+    "endMs": 6430,
+    "timestampMs": 6440,
+    "confidence": 0.929684
+  },
+  {
+    "text": " route,",
+    "startMs": 6430,
+    "endMs": 6990,
+    "timestampMs": 6680,
+    "confidence": 0.991991
+  },
+  {
+    "text": " stays",
+    "startMs": 6990,
+    "endMs": 7460,
+    "timestampMs": 7180,
+    "confidence": 0.456753
+  },
+  {
+    "text": " silent",
+    "startMs": 7460,
+    "endMs": 7900,
+    "timestampMs": 7720,
+    "confidence": 0.997489
+  },
+  {
+    "text": " about",
+    "startMs": 7900,
+    "endMs": 8320,
+    "timestampMs": 8060,
+    "confidence": 0.947569
+  },
+  {
+    "text": " what",
+    "startMs": 8320,
+    "endMs": 8580,
+    "timestampMs": 8460,
+    "confidence": 0.986927
+  },
+  {
+    "text": " you",
+    "startMs": 8580,
+    "endMs": 8760,
+    "timestampMs": 8700,
+    "confidence": 0.994738
+  },
+  {
+    "text": " know",
+    "startMs": 8760,
+    "endMs": 9110,
+    "timestampMs": 8880,
+    "confidence": 0.994757
+  },
+  {
+    "text": " and",
+    "startMs": 9110,
+    "endMs": 9320,
+    "timestampMs": 9200,
+    "confidence": 0.233301
+  },
+  {
+    "text": " warns",
+    "startMs": 9320,
+    "endMs": 9800,
+    "timestampMs": 9440,
+    "confidence": 0.956625
+  },
+  {
+    "text": " only",
+    "startMs": 9800,
+    "endMs": 10080,
+    "timestampMs": 10020,
+    "confidence": 0.965513
+  },
+  {
+    "text": " about",
+    "startMs": 10080,
+    "endMs": 10570,
+    "timestampMs": 10320,
+    "confidence": 0.992597
+  },
+  {
+    "text": " what",
+    "startMs": 10570,
+    "endMs": 10820,
+    "timestampMs": 10680,
+    "confidence": 0.969681
+  },
+  {
+    "text": " changed.",
+    "startMs": 10820,
+    "endMs": 11381,
+    "timestampMs": 11040,
+    "confidence": 0.916969
+  },
+  {
+    "text": " New",
+    "startMs": 11595,
+    "endMs": 11800,
+    "timestampMs": 11800,
+    "confidence": 0.97894
+  },
+  {
+    "text": " object",
+    "startMs": 11800,
+    "endMs": 12470,
+    "timestampMs": 12220,
+    "confidence": 0.926085
+  },
+  {
+    "text": " ahead,",
+    "startMs": 12470,
+    "endMs": 13080,
+    "timestampMs": 12620,
+    "confidence": 0.987831
+  },
+  {
+    "text": " left",
+    "startMs": 13080,
+    "endMs": 13570,
+    "timestampMs": 13240,
+    "confidence": 0.95039
+  },
+  {
+    "text": " three",
+    "startMs": 13570,
+    "endMs": 13970,
+    "timestampMs": 13680,
+    "confidence": 0.632465
+  },
+  {
+    "text": " steps.",
+    "startMs": 13970,
+    "endMs": 14335,
+    "timestampMs": 14000,
+    "confidence": 0.998235
+  },
+  {
+    "text": " Offline",
+    "startMs": 15320,
+    "endMs": 15460,
+    "timestampMs": 15660,
+    "confidence": 0.637607
+  },
+  {
+    "text": " on",
+    "startMs": 15460,
+    "endMs": 15670,
+    "timestampMs": 16180,
+    "confidence": 0.621671
+  },
+  {
+    "text": " your",
+    "startMs": 15670,
+    "endMs": 16100,
+    "timestampMs": 16380,
+    "confidence": 0.997992
+  },
+  {
+    "text": " phone,",
+    "startMs": 16100,
+    "endMs": 16890,
+    "timestampMs": 16720,
+    "confidence": 0.997487
+  },
+  {
+    "text": " RaahSathi.",
+    "startMs": 16890,
+    "endMs": 17861,
+    "timestampMs": 17140,
+    "confidence": 0.82428
+  }
+]

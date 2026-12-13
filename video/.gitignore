@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+node_modules/
+out/*
+!out/raahsathi.mp4
+!out/raahsathi-vertical.mp4
+.remotion/
+.venv/
+whisper-models/
+whisper-cpp/
+assets/audio/segments/trimmed/
+assets/audio/voiceover-16k.wav
+*.log

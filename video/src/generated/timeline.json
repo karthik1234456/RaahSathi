@@ -1,0 +1,77 @@
+{
+  "fps": 30,
+  "totalDurationSec": 18.133,
+  "totalFrames": 544,
+  "speechDurationSec": 16.189,
+  "scenes": {
+    "scene1": {
+      "startSec": 0,
+      "endSec": 2.961,
+      "startFrame": 0,
+      "endFrame": 89
+    },
+    "scene2": {
+      "startSec": 2.961,
+      "endSec": 5.264,
+      "startFrame": 89,
+      "endFrame": 158
+    },
+    "scene3": {
+      "startSec": 5.264,
+      "endSec": 11.395,
+      "startFrame": 158,
+      "endFrame": 342
+    },
+    "scene4": {
+      "startSec": 11.395,
+      "endSec": 15.22,
+      "startFrame": 342,
+      "endFrame": 457,
+      "pingSec": 11.45,
+      "pingFrame": 343,
+      "alertVoiceStartSec": 11.615,
+      "alertVoiceStartFrame": 348,
+      "alertVoiceEndSec": 14.295,
+      "stopPulseSec": 14.401,
+      "stopPulseFrame": 432
+    },
+    "scene5": {
+      "startSec": 15.22,
+      "endSec": 18.133,
+      "startFrame": 457,
+      "endFrame": 544
+    }
+  },
+  "audioCues": {
+    "narrator_1": {
+      "startSec": 0.09,
+      "endSec": 2.905,
+      "voice": "en-IN-NeerjaNeural",
+      "engine": "edge-tts"
+    },
+    "narrator_2": {
+      "startSec": 3.018,
+      "endSec": 5.209,
+      "voice": "en-IN-NeerjaNeural",
+      "engine": "edge-tts"
+    },
+    "narrator_3": {
+      "startSec": 5.319,
+      "endSec": 11.341,
+      "voice": "en-IN-NeerjaNeural",
+      "engine": "edge-tts"
+    },
+    "assistant_alert": {
+      "startSec": 11.615,
+      "endSec": 14.295,
+      "voice": "en-IN-PrabhatNeural",
+      "engine": "edge-tts"
+    },
+    "narrator_4": {
+      "startSec": 15.34,
+      "endSec": 17.821,
+      "voice": "en-IN-NeerjaNeural",
+      "engine": "edge-tts"
+    }
+  }
+}

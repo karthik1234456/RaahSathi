@@ -1,0 +1,47 @@
+[
+  {
+    "id": "narrator_1",
+    "role": "narrator",
+    "text": "Blind people walk the same streets every day.",
+    "file": "narrator_1.mp3",
+    "voice": "en-IN-NeerjaNeural",
+    "engine": "edge-tts",
+    "durationSec": 3.864
+  },
+  {
+    "id": "narrator_2",
+    "role": "narrator",
+    "text": "Then, overnight, a pit appears.",
+    "file": "narrator_2.mp3",
+    "voice": "en-IN-NeerjaNeural",
+    "engine": "edge-tts",
+    "durationSec": 3.528
+  },
+  {
+    "id": "narrator_3",
+    "role": "narrator",
+    "text": "RaahSathi learns your route, stays silent about what you know, and warns only about what changed.",
+    "file": "narrator_3.mp3",
+    "voice": "en-IN-NeerjaNeural",
+    "engine": "edge-tts",
+    "durationSec": 7.44
+  },
+  {
+    "id": "assistant_alert",
+    "role": "assistant",
+    "text": "New object ahead, left, three steps.",
+    "file": "assistant_alert.mp3",
+    "voice": "en-IN-PrabhatNeural",
+    "engine": "edge-tts",
+    "durationSec": 3.72
+  },
+  {
+    "id": "narrator_4",
+    "role": "narrator",
+    "text": "Offline, on your phone. RaahSathi.",
+    "file": "narrator_4.mp3",
+    "voice": "en-IN-NeerjaNeural",
+    "engine": "edge-tts",
+    "durationSec": 4.68
+  }
+]
